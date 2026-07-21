@@ -1,0 +1,7 @@
+services:
+  torque-api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      TORQUE_DEVICE_TOKEN: change-me
+    restart: unless-stopped
